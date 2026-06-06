@@ -1,0 +1,6 @@
+{
+  "name": "TalkToMe",
+  "description": "A location-aware presence layer for starting spontaneous real-world conversations at public venues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
